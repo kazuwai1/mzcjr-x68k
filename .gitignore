@@ -1,0 +1,14 @@
+*.o
+*.a
+*.elf
+tests/test_host
+tests/test_mzcjr.x
+tests/host_output.txt
+tests/run68_output.txt
+tests/SAMPLE.DIC
+tests/MZCJR.DIC
+tests/MLEARN.DAT
+tests/MUSERDIC.TXT
+MUSERDIC.TXT
+MLEARN.DAT
+__pycache__/
